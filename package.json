@@ -1,0 +1,16 @@
+{
+  "name": "elamaran-ng-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portfolio of Elamaran N G, UI/UX & Product Designer. Static HTML/CSS/JS site, deployed with GitHub Pages.",
+  "type": "module",
+  "scripts": {
+    "start": "node scripts/serve.mjs . 8080",
+    "check": "node scripts/build.mjs --check",
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/serve.mjs dist 8080"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
