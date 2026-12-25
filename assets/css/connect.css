@@ -1,0 +1,70 @@
+/* Let's Connect. Loads after styles.css; uses only the site's tokens. */
+/* the section above already ends with 200px, so this one starts at 0, like Process, AI, Experience and "A little more" */
+.contact.cn{padding-top:0}
+.cn .lc-avail,.cn .lc-clock,.cn .lc-text{margin-top:0}
+.cn-meta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px}
+.cn-ask{font-size:clamp(24px,2.2vw,34px);line-height:1.2;letter-spacing:-.03em;font-weight:500;max-width:22ch}
+.cn-ask .lt{font-weight:300}
+.cn .mail-a{display:inline-block;font-size:clamp(20px,2vw,28px);font-weight:600;letter-spacing:-.02em;line-height:1.4;border-bottom:1px solid transparent;transition:border-color .4s,color .4s}
+.cn .mail-a:hover{color:var(--accent-text);border-color:currentColor}
+.cn .label{display:block;margin-bottom:8px}
+.cn-cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px}
+.cn-cta p{color:var(--muted);font-size:15px}
+/* icons: 24px in 48px targets, one 56px rhythm; the outer icons line up optically with the text edge */
+.cn-s{list-style:none;display:flex;gap:8px;margin-inline:-12px}
+.cn-s a{display:grid;place-items:center;width:48px;height:48px;color:var(--fg);transition:color .45s var(--ease),transform .6s var(--ease)}
+.cn-s svg{width:24px;height:24px;display:block}
+.cn-s a:hover,.cn-s a:focus-visible{color:var(--accent-text);transform:translateY(-3px)}
+.cn .foot{margin-top:0}
+/* responsive frames */
+.rf{width:214px;flex:none}
+.rf svg{display:block;width:100%;height:auto;overflow:visible}
+.rf rect{fill:var(--fg)}
+.rf .f0{fill-opacity:.15}.rf .f1,.rf .f2{fill-opacity:.09}.rf .f3{fill-opacity:.06}
+.rf .handle{fill:var(--accent)}
+@media (max-width:640px){
+  .cn .lc-title{font-size:13vw}
+  .cn .lc-clock{max-width:calc(100% - 76px)}
+  .rf{position:absolute;right:0;width:58px}
+  .cn-cta .btn{width:100%;justify-content:center}
+  .cn-s{justify-content:space-between}
+}
+
+/* Layout: one open statement, then one contact line. No columns, no vertical rules.
+   A single second axis (column 9) carries the frames, the supporting text and the icons. */
+.lcx{border-top:1px solid var(--border);padding-top:clamp(36px,4vw,56px);position:relative}
+.lcx-top,.lcx-say,.lcx-line{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px}
+.lcx-top{align-items:end;margin-top:clamp(24px,2.6vw,36px)}
+.lcx-top .lc-title{grid-column:1/9}
+.lcx-top .rf{grid-column:9/13;margin-bottom:10px}
+.lcx-say{align-items:end;margin-top:clamp(22px,2.4vw,34px);padding-bottom:clamp(40px,4vw,56px)}
+.lcx-say .cn-ask{grid-column:1/9}
+.lcx-say .lc-text{grid-column:9/13}
+.lcx-line{align-items:center;border-top:1px solid var(--border);padding-block:28px}
+.lcx-main{grid-column:1/9;display:flex;align-items:center;gap:20px clamp(28px,3.4vw,52px)}
+.lcx-line .cn-s{grid-column:9/13}
+@media (max-width:1199px) and (min-width:641px){
+  .lcx-line .mail-a{padding-block:8px;margin-block:-8px}
+  .lcx-top .lc-title,.lcx-say .cn-ask{grid-column:1/8}
+  .lcx-top .rf,.lcx-say .lc-text,.lcx-line .cn-cta,.lcx-line .cn-s{grid-column:8/13}
+  .lcx-main{display:contents}
+  .lcx-main>div:first-child{grid-column:1/8}
+  .lcx-line .cn-cta{gap:10px 20px}
+  .lcx-line .cn-s{margin-top:14px;margin-bottom:-12px}
+}
+@media (max-width:900px) and (min-width:641px){ .rf{width:170px} .lcx-say .lc-text{font-size:15px} .cn-s{gap:2px} }
+@media (max-width:640px){
+  .lcx{padding-top:32px}
+  .lcx-top,.lcx-say,.lcx-line,.lcx-main{display:block}
+  .lcx-top{margin-top:36px}
+  .lcx .rf{top:32px;margin:0}
+  .lcx-say{margin-top:22px;padding-bottom:32px}
+  .lcx-say .lc-text{margin-top:16px}
+  /* phones: one continuous column, no inner rule; compact button with the reply note beside it, icons kept together */
+  .lcx-line{border-top:0;padding-block:0 20px}
+  .lcx-line .cn-cta{margin-top:18px;gap:12px}
+  .lcx-line .cn-cta .btn{width:auto;height:52px;padding:0 24px}
+  .lcx-line .mail-a{padding-block:8px;margin-block:-8px}
+  .lcx-line .cn-cta p{font-size:14px}
+  .lcx-line .cn-s{margin:16px -12px 0;justify-content:flex-start;gap:4px}
+}

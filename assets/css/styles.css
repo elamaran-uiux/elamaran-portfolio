@@ -485,15 +485,26 @@ section{position:relative}
 .mcard.projected{background:transparent;color:var(--fg);border:1.5px dashed var(--accent)}
 .mcard.projected > span{color:var(--muted);opacity:1}
 .mcard em{font-style:normal;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--accent-text);border:1px solid currentColor;border-radius:20px;padding:4px 10px;align-self:flex-start;margin-bottom:18px}
-.about-vis{grid-column:1/6;position:relative;padding-bottom:90px;align-self:start}
-.about-vis .about-photo{width:82%}
+/* photo and MY PATH card never overlap: stacked in the left column by default, side by side from 1200px and from 640 to 900px */
+.about-vis{grid-column:1/6;position:relative;align-self:start;display:grid;grid-template-columns:minmax(0,1fr);gap:28px}
+.about-vis .about-photo{grid-column:auto;width:100%}
 .about-copy{grid-column:7/13}
-.path-card{position:absolute;right:0;bottom:0;width:min(300px,64%);background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:20px 22px;box-shadow:var(--shadow)}
+.path-card{position:relative;width:100%;max-width:340px;background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:20px 22px;box-shadow:var(--shadow)}
 .path-card ol{list-style:none;margin-top:12px;position:relative}
 .path-card ol::before{content:"";position:absolute;left:40px;top:12px;bottom:12px;width:1px;background:var(--border)}
 .path-card li{display:grid;grid-template-columns:52px 1fr;font-size:14px;font-weight:600;padding:6px 0;position:relative}
 .path-card time{color:var(--muted);font-variant-numeric:tabular-nums}
 .path-card li.now{color:var(--accent-text)}
+@media (min-width:1200px){
+  .about-grid{grid-template-columns:minmax(0,1.38fr) minmax(0,1fr);column-gap:clamp(40px,4vw,72px)}
+  .about-vis,.about-copy{grid-column:auto}
+  .about-vis{grid-template-columns:minmax(0,1fr) 296px;gap:24px;align-items:end}
+  .path-card{margin-bottom:18px}
+}
+@media (min-width:640px) and (max-width:900px){
+  .about-vis{grid-template-columns:minmax(0,420px) 296px;gap:24px;align-items:end}
+  .path-card{margin-bottom:18px}
+}
 .principles{list-style:none;margin-top:40px;border-top:1px solid var(--border)}
 .principles li{display:grid;grid-template-columns:190px 1fr;gap:20px;padding:16px 0;border-bottom:1px solid var(--border)}
 .principles b{font-weight:700}
@@ -536,7 +547,7 @@ section{position:relative}
   .mgrid,.mgrid.four{grid-template-columns:1fr 1fr}
   .mcard.feature{grid-row:auto;grid-column:span 2}
   .about-vis,.about-copy{grid-column:1/-1}
-  .about-vis{max-width:500px}
+  .about-vis{max-width:none}
   .vtl{grid-column:1/-1}
   .vt{grid-template-columns:1fr;gap:6px}
   .vt-hl{grid-template-columns:1fr}
@@ -839,4 +850,14 @@ section{position:relative}
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
   .badge svg.ring{animation:none}
+}
+
+/* Light theme, desktop/tablet layouts (901px+): "Matter." (last heading word) overlaps the hero portrait.
+   1) a soft, feathered wash in the page background colour sits behind that word only (positioned in em,
+      so it follows the text at every screen width), and 2) a halo in the same colour hugs the letters.
+   Heading text, font, size and colour are unchanged. Dark theme and the mobile layout are unaffected. */
+@media (min-width:901px){
+  [data-mode="light"] .hero-title::before{content:"";position:absolute;z-index:-1;left:calc(28% + 1.2em);width:4.6em;top:60%;bottom:-8%;pointer-events:none;
+    background:radial-gradient(closest-side,var(--bg) 50%,color-mix(in srgb,var(--bg) 75%,transparent) 75%,transparent 100%)}
+  [data-mode="light"] .hero-title .acc{text-shadow:0 0 2px var(--bg),0 0 6px var(--bg),0 0 12px var(--bg),0 0 22px color-mix(in srgb,var(--bg) 85%,transparent),0 0 40px color-mix(in srgb,var(--bg) 60%,transparent)}
 }

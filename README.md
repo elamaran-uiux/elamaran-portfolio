@@ -129,7 +129,8 @@ After any change: preview locally (section 3), then commit/upload the changed fi
 
 ### Replace the hero photo
 Overwrite **`assets/images/hero/hero-portrait.jpg`** with your new photo, keeping the same file name.
-- Use a portrait photo in the same framing as the current one (about **1086 × 1448 px**, 3:4) and keep it under ~300 KB.
+- Use a portrait photo with the face centred, like the current one (**1254 × 1254 px**), and keep it under ~300 KB. The photo fills its frame (`object-fit: cover`), so square or portrait shapes both work.
+- In light theme, a soft wash behind the word "Matter." keeps the heading readable where it overlaps the photo (see the end of `assets/css/styles.css`). Check the heading after changing the photo.
 - Using a different name or format (e.g. `.webp`)? Change the `src` of `<img id="heroImg" …>` in `index.html`, and update its `alt` text if the photo changes.
 
 ### Replace the résumé

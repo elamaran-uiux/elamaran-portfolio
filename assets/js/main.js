@@ -243,6 +243,8 @@ function openCS(id){
 }
 function closeCS(){ drawer.classList.remove('open'); drawer.setAttribute('aria-hidden','true'); if(lenis)lenis.start(); document.body.style.overflow=''; if(lastFocus)lastFocus.focus(); }
 $$('[data-open]').forEach(function(el){ el.addEventListener('click',function(){openCS(el.dataset.open)}); el.addEventListener('keydown',function(e){ if(e.key==='Enter'||e.key===' '){e.preventDefault();openCS(el.dataset.open)} }); });
+/* project covers: a click goes to the same place as the card's one View Case Study link */
+$$('[data-card-link]').forEach(function(el){ el.addEventListener('click',function(){ var a=$('.p-actions a',el.closest('.proj')); if(a) a.click(); }); });
 $$('[data-close]',drawer).forEach(function(el){el.addEventListener('click',closeCS)});
 var lb=$('#lightbox');
 $('#lbImg').src=$('#certOpen img').src;
@@ -320,6 +322,13 @@ $$('[data-split]').forEach(function(el){
 });
 /* ---- fades ---- */
 ScrollTrigger.batch('.fade',{start:'top 90%',once:true,onEnter:function(b){ gsap.to(b,{autoAlpha:1,y:0,duration:1.2,ease:EASE,stagger:.08,overwrite:true}); }});
+/* ---- MY PATH card: fade up once, then its entries follow one by one ---- */
+var pathCard=$('.path-card');
+if(pathCard){
+  gsap.timeline({scrollTrigger:{trigger:pathCard,start:'top 88%',once:true}})
+    .fromTo(pathCard,{autoAlpha:0,y:24},{autoAlpha:1,y:0,duration:.9,ease:'power3.out',clearProps:'transform'})
+    .fromTo($$('li',pathCard),{autoAlpha:0,y:10},{autoAlpha:1,y:0,duration:.6,ease:'power2.out',stagger:.12,clearProps:'transform'},'-=.5');
+}
 /* ---- mask reveals ---- */
 $$('.mask').forEach(function(m){
   var inner=m.querySelector('img')||m.firstElementChild;

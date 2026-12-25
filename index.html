@@ -10,6 +10,8 @@
 <script src="assets/js/theme-init.js"></script>
 <link rel="stylesheet" href="assets/fonts/manrope/manrope.css">
 <link rel="stylesheet" href="assets/css/styles.css">
+<link rel="stylesheet" href="assets/css/about-path.css">
+<link rel="stylesheet" href="assets/css/connect.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -85,7 +87,7 @@
   <div class="hero-portrait">
     <span class="portrait-frame" aria-hidden="true"></span>
     <div class="portrait" data-cursor="link">
-      <img id="heroImg" src="assets/images/hero/hero-portrait.jpg" alt="Portrait of Elamaran N G wearing a dark green shirt" fetchpriority="high">
+      <img id="heroImg" src="assets/images/hero/hero-portrait.jpg" alt="Portrait of Elamaran N G with a slight smile, wearing a dark green T-shirt" fetchpriority="high">
     </div>
     <div class="badge" aria-hidden="true">
       <svg class="ring" viewBox="0 0 132 132"><defs><path id="circ" d="M66,66 m-52,0 a52,52 0 1,1 104,0 a52,52 0 1,1 -104,0"/></defs><text><textPath href="#circ" textLength="322" lengthAdjust="spacing">Open to work · UI/UX · Product design ·</textPath></text></svg>
@@ -129,8 +131,8 @@
     </div>
     <div class="works gallery">
       <article class="wcard proj" id="bakeflow">
-        <div class="p-media" data-open="bakeflow" data-cursor="view" role="button" tabindex="0" aria-label="Open the BakeFlow case study">
-          <div class="p-frame"><div class="p-img mask"><img id="bfImg" src="assets/images/projects/bakeflow-cover.webp" alt="BakeFlow UI/UX case study cover: the bakery platform shown on a laptop, tablets and a POS screen, with the tagline One order. Four interfaces. One source of truth."><span class="p-chip">Open case study</span></div></div>
+        <div class="p-media" data-card-link data-cursor="view">
+          <div class="p-frame"><div class="p-img mask"><img id="bfImg" src="assets/images/projects/bakeflow-cover.webp" alt="BakeFlow UI/UX case study cover: the bakery platform shown on a laptop, tablets and a POS screen, with the tagline One order. Four interfaces. One source of truth."></div></div>
         </div>
         <div class="wc-body">
           <div class="wc-meta fade"><span class="tag on">Case study</span><span>2026</span></div>
@@ -138,13 +140,13 @@
           <p class="p-sub fade">One order. Four interfaces. One source of truth. A bakery platform connecting the website, dashboard, POS and kitchen display.</p>
           <dl class="wc-facts fade"><div><dt>Project type</dt><dd>Bakery Business Management Platform</dd></div><div><dt>Interfaces</dt><dd>Website, Dashboard, POS, Kitchen Display</dd></div></dl>
           <div class="p-actions fade">
-            <button class="btn sm primary" data-open="bakeflow" data-cursor="link">View Case Study</button>
+            <a class="btn sm primary" href="https://elamaran-uiux.github.io/bakeflow-case-study/" target="_blank" rel="noopener noreferrer" data-cursor="link">View Case Study<span class="sr">: BakeFlow (opens in a new tab)</span></a>
           </div>
         </div>
       </article>
       <article class="wcard proj" id="crickcraft">
-        <div class="p-media" data-open="crickcraft" data-cursor="view" role="button" tabindex="0" aria-label="Open the CrickCraft case study">
-          <div class="p-frame"><div class="p-img mask"><img id="ccImg" src="assets/images/projects/crickcraft-cover.jpg" alt="CrickCraft UI/UX case study cover: a phone showing the CrickCraft app beside a cricket ball, with the tagline Built for Real Cricket Conditions"><span class="p-chip">Open case study</span></div></div>
+        <div class="p-media" data-card-link data-cursor="view">
+          <div class="p-frame"><div class="p-img mask"><img id="ccImg" src="assets/images/projects/crickcraft-cover.jpg" alt="CrickCraft UI/UX case study cover: a phone showing the CrickCraft app beside a cricket ball, with the tagline Built for Real Cricket Conditions"></div></div>
         </div>
         <div class="wc-body">
           <div class="wc-meta fade"><span class="tag on">Case study</span><span>2025</span></div>
@@ -152,14 +154,13 @@
           <p class="p-sub fade">A mobile-first app to train, track and improve cricket performance, designed end to end from user research to a tested high-fidelity prototype.</p>
           <dl class="wc-facts fade"><div><dt>Project type</dt><dd>Mobile app UI/UX</dd></div><div><dt>My role</dt><dd>UI/UX Designer (end to end)</dd></div><div><dt>Tools</dt><dd>Figma</dd></div></dl>
           <div class="p-actions fade">
-            <button class="btn sm primary" data-open="crickcraft" data-cursor="link">View Case Study</button>
-            <a class="btn sm" href="https://www.behance.net/gallery/244630971/Crickcraft-Cricket-Training-App-UIUX-Case-Study" target="_blank" rel="noopener noreferrer" data-cursor="link">View on Behance ↗<span class="sr">(opens in a new tab)</span></a>
+            <a class="btn sm primary" href="https://www.behance.net/gallery/244630971/Crickcraft-Cricket-Training-App-UIUX-Case-Study" target="_blank" rel="noopener noreferrer" data-cursor="link">View Case Study<span class="sr">: CrickCraft (opens in a new tab)</span></a>
           </div>
         </div>
       </article>
       <article class="wcard proj" id="sbi">
-        <div class="p-media" data-open="sbi" data-cursor="view" role="button" tabindex="0" aria-label="Open the SBI website redesign case study">
-          <div class="p-frame"><div class="p-img mask"><img id="sbiImg" src="assets/images/projects/sbi-cover.jpg" alt="SBI Banking Website Redesign case study cover: a laptop showing the redesigned SBI homepage with the headline Your Money, Made Simpler"><span class="p-chip">Open case study</span></div></div>
+        <div class="p-media" data-card-link data-cursor="view">
+          <div class="p-frame"><div class="p-img mask"><img id="sbiImg" src="assets/images/projects/sbi-cover.jpg" alt="SBI Banking Website Redesign case study cover: a laptop showing the redesigned SBI homepage with the headline Your Money, Made Simpler"></div></div>
         </div>
         <div class="wc-body">
           <div class="wc-meta fade"><span class="tag on">Case study</span><span>2025</span></div>
@@ -167,8 +168,7 @@
           <p class="p-sub fade">A redesign of a complex public banking website, with rebuilt information architecture and navigation so everyday tasks are easier to find.</p>
           <dl class="wc-facts fade"><div><dt>Project type</dt><dd>Website UI/UX redesign</dd></div><div><dt>My role</dt><dd>UI/UX Designer</dd></div><div><dt>Tools</dt><dd>Figma</dd></div></dl>
           <div class="p-actions fade">
-            <button class="btn sm primary" data-open="sbi" data-cursor="link">View Case Study</button>
-            <a class="btn sm" href="https://www.behance.net/gallery/250289003/SBI-Website-Redesign" target="_blank" rel="noopener noreferrer" data-cursor="link">View on Behance ↗<span class="sr">(opens in a new tab)</span></a>
+            <a class="btn sm primary" href="https://www.behance.net/gallery/250289003/SBI-Website-Redesign" target="_blank" rel="noopener noreferrer" data-cursor="link">View Case Study<span class="sr">: SBI website redesign (opens in a new tab)</span></a>
           </div>
         </div>
       </article>
@@ -184,26 +184,18 @@
       <span class="label fade">About</span>
       <h2 id="about-h" data-split>From factory floors <span class="lt">to user flows.</span></h2>
     </div>
-    <div class="about-grid">
-      <div class="about-vis">
+    <div class="ab">
         <figure class="about-photo">
           <div class="frame mask"><img data-speed="-8" src="assets/images/about/about-portrait.jpg" alt="Studio portrait of Elamaran N G in a dark blazer and white shirt"></div>
         </figure>
-        <div class="path-card fade" aria-label="Career path">
-          <span class="label">My path</span>
-          <ol>
-            <li><time>2017</time>B.Tech, Textile Technology</li>
-            <li><time>2022</time>Production, textile industry</li>
-            <li><time>2025</time>Advanced UI/UX, Aspira</li>
-            <li class="now"><time>2026</time>UI/UX Designer, Paigeon</li>
-          </ol>
-        </div>
-      </div>
-      <div class="about-copy">
-        <p class="about-lead" id="aboutLead">I design for the person on the other side of the screen — <span class="muted">someone busy, a little distracted, and trying to get one thing done.</span></p>
+        <div class="about-copy"><p class="about-lead" id="aboutLead">I design for the person on the other side of the screen — <span class="muted">someone busy, a little distracted, and trying to get one thing done.</span></p>
         <div class="about-body">
           <p class="fade">I studied Textile Technology and spent three years in textile production, supervising teams of 35+ and tracing problems back to their root cause. That habit of asking why is what drew me to design.</p>
           <p class="fade">After training in Advanced UI/UX Design at Aspira Design Academy, Bengaluru, I now bring the same structured thinking to research, flows and interfaces as a UI/UX designer at Paigeon.</p>
+        </div></div>
+        <div class="mp" role="group" aria-label="Career path">
+          <span class="label fade">My path</span>
+          <div class="mp-in"><span class="mp-line" aria-hidden="true"><i></i></span><ol><li style="--i:0"><span class="mp-node" aria-hidden="true"></span><time>2017</time><b>B.Tech, Textile Technology</b></li><li style="--i:1"><span class="mp-node" aria-hidden="true"></span><time>2022</time><b>Production, textile industry</b></li><li style="--i:2"><span class="mp-node" aria-hidden="true"></span><time>2025</time><b>Advanced UI/UX, Aspira</b></li><li style="--i:3" class="now"><span class="mp-node" aria-hidden="true"></span><time>2026</time><b>UI/UX Designer, Paigeon</b></li></ol></div>
         </div>
         <ul class="principles">
           <li class="fade"><b>User-centred design</b><span>Decisions start with real people, their goals and their context.</span></li>
@@ -212,7 +204,6 @@
           <li class="fade"><b>Prototyping</b><span>Make ideas clickable early so they can be tested and improved.</span></li>
           <li class="fade"><b>Product thinking</b><span>Balance user needs, business goals and technical feasibility.</span></li>
         </ul>
-      </div>
     </div>
   </div>
 </section>
@@ -327,29 +318,13 @@
 </section>
 
 <!-- CONTACT -->
-<section class="contact" id="contact" aria-labelledby="contact-h">
+<section class="contact cn" id="contact" aria-labelledby="contact-h">
   <div class="wrap">
-    <div class="contact-top">
-      <h2 id="contact-h" data-split>Have a product that should feel <span class="lt">simpler? Let’s talk.</span></h2>
-      <div class="contact-side fade"><p>Open to full-time UI/UX and product design roles, and to freelance projects. I usually reply within a day.</p><div class="contact-btns"><a class="btn primary" href="mailto:elamaranng7@gmail.com?subject=Portfolio%20Inquiry" target="_blank" rel="noopener noreferrer" data-cursor="link" data-contact aria-haspopup="dialog">Contact Me ↗</a><a class="btn" href="https://www.linkedin.com/in/elamaranganesh" target="_blank" rel="noopener noreferrer" data-cursor="link">LinkedIn ↗<span class="sr">(opens in a new tab)</span></a></div></div>
-    </div>
-<p class="contact-email fade"><a href="mailto:elamaranng7@gmail.com" target="_blank" rel="noopener noreferrer" data-cursor="link">elamaranng7@gmail.com</a></p>
-    <div class="lc" id="connect">
-      <figure class="lc-photo fade"><div class="lc-frame"><img src="assets/images/footer/footer-portrait.jpg" alt="Black-and-white portrait of Elamaran N G, looking to the side" loading="lazy"></div></figure>
-      <div class="lc-copy">
-        <h2 class="lc-title" id="lc-h" data-split>Let’s Connect</h2>
-        <p class="lc-avail fade"><span class="pulse" aria-hidden="true"></span>Open to Opportunities</p>
-        <p class="lc-text fade">Open to full-time UI/UX and Product Design opportunities, as well as freelance projects.</p>
-        <ul class="lc-social fade" aria-label="Elsewhere">
-          <li><a href="https://www.behance.net/elamaranganesh2000" target="_blank" rel="noopener noreferrer" aria-label="Behance (opens in a new tab)" title="Behance" data-cursor="link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h4.6a2.4 2.4 0 0 1 0 4.8H3zM3 11.8h5.2a2.6 2.6 0 0 1 0 5.2H3z"/><path d="M14.2 13.6h6.6a3.3 3.3 0 1 0-1 2.5"/><path d="M15 8.4h4.6"/></svg></a></li>
-          <li><a href="https://github.com/elamaran-uiux" target="_blank" rel="noopener noreferrer" aria-label="GitHub (opens in a new tab)" title="GitHub" data-cursor="link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></a></li>
-          <li><a href="https://www.instagram.com/im_elamaran_ganesh/" target="_blank" rel="noopener noreferrer" aria-label="Instagram (opens in a new tab)" title="Instagram" data-cursor="link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".7" fill="currentColor"/></svg></a></li>
-          <li><a href="mailto:elamaranng7@gmail.com?subject=Portfolio%20Inquiry" target="_blank" rel="noopener noreferrer" aria-label="Email elamaranng7@gmail.com" title="Email" data-cursor="link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/></svg></a></li>
-          <li><a href="https://www.linkedin.com/in/elamaranganesh" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (opens in a new tab)" title="LinkedIn" data-cursor="link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 11v5.5"/><circle cx="8" cy="7.7" r=".6" fill="currentColor"/><path d="M12 16.5V11m0 2.6a2.6 2.6 0 0 1 5.2 0v2.9"/></svg></a></li>
-          <li><a href="https://dribbble.com/elamaran-ganesh" target="_blank" rel="noopener noreferrer" aria-label="Dribbble (opens in a new tab)" title="Dribbble" data-cursor="link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8.6 3.7c3.3 4.4 5.6 9.7 6.6 16.5M3.1 10.6c4.8.3 9.7-.6 14-3.4M5.9 18.6c3.5-4.3 8.7-5.9 14.9-4.4"/></svg></a></li>
-        </ul>
-        <p class="lc-clock"><span>Your local time</span><time id="localClock">--:--</time></p>
-      </div>
+    <div class="lcx" id="connect">
+      <div class="cn-meta"><p class="lc-avail fade"><span class="pulse" aria-hidden="true"></span>Open to Opportunities</p><p class="lc-clock fade"><span>Your local time</span><time id="localClock">--:--</time></p></div>
+      <div class="lcx-top"><h2 class="lc-title" id="contact-h" data-split>Let’s Connect</h2><div class="rf fade" aria-hidden="true"></div></div>
+      <div class="lcx-say"><p class="cn-ask fade">Have a product that should feel <span class="lt">simpler? Let’s talk.</span></p><p class="lc-text fade">Open to full-time UI/UX and Product Design opportunities, as well as freelance projects.</p></div>
+      <div class="lcx-line"><div class="lcx-main"><div class="fade"><span class="label">Email</span><a class="mail-a" href="mailto:elamaranng7@gmail.com" target="_blank" rel="noopener noreferrer" data-cursor="link">elamaranng7@gmail.com</a></div><div class="cn-cta fade"><a class="btn primary" href="mailto:elamaranng7@gmail.com?subject=Portfolio%20Inquiry" target="_blank" rel="noopener noreferrer" data-cursor="link" data-contact aria-haspopup="dialog">Get in touch <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a><p>I usually reply within a day.</p></div></div><ul class="cn-s fade" aria-label="Social profiles"><li><a href="https://www.linkedin.com/in/elamaranganesh" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (opens in a new tab)" data-cursor="link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 11v5.5"/><circle cx="8" cy="7.7" r=".6" fill="currentColor"/><path d="M12 16.5V11m0 2.6a2.6 2.6 0 0 1 5.2 0v2.9"/></svg></a></li><li><a href="https://www.behance.net/elamaranganesh2000" target="_blank" rel="noopener noreferrer" aria-label="Behance (opens in a new tab)" data-cursor="link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h4.6a2.4 2.4 0 0 1 0 4.8H3zM3 11.8h5.2a2.6 2.6 0 0 1 0 5.2H3z"/><path d="M14.2 13.6h6.6a3.3 3.3 0 1 0-1 2.5"/><path d="M15 8.4h4.6"/></svg></a></li><li><a href="https://github.com/elamaran-uiux" target="_blank" rel="noopener noreferrer" aria-label="GitHub (opens in a new tab)" data-cursor="link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></a></li><li><a href="https://www.instagram.com/im_elamaran_ganesh/" target="_blank" rel="noopener noreferrer" aria-label="Instagram (opens in a new tab)" data-cursor="link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".7" fill="currentColor"/></svg></a></li><li><a href="https://dribbble.com/elamaran-ganesh" target="_blank" rel="noopener noreferrer" aria-label="Dribbble (opens in a new tab)" data-cursor="link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8.6 3.7c3.3 4.4 5.6 9.7 6.6 16.5M3.1 10.6c4.8.3 9.7-.6 14-3.4M5.9 18.6c3.5-4.3 8.7-5.9 14.9-4.4"/></svg></a></li></ul></div>
     </div>
     <footer class="foot">
       <span>© 2026 Elamaran N G</span>
@@ -433,5 +408,7 @@
 <script src="assets/js/projects-data.js"></script>
 <script src="assets/js/main.js"></script>
 <script src="assets/js/enhancements.js"></script>
+<script src="assets/js/about-path.js"></script>
+<script src="assets/js/connect.js"></script>
 </body>
 </html>

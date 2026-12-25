@@ -1,0 +1,46 @@
+/* About: vertical career journey (MY PATH). Loads after styles.css; uses only its tokens, type sizes and motion curve. */
+
+/* ---------- About: vertical career journey ---------- */
+.ab{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;row-gap:64px}
+.ab .about-photo{grid-column:1/6;grid-row:1/3;align-self:start;max-width:none}
+.ab .about-copy{grid-column:7/13;grid-row:1}
+.ab .mp{grid-column:7/13;grid-row:2;padding-top:28px;border-top:1px solid var(--border)}
+.ab .principles{grid-column:1/-1;margin-top:clamp(0px,2vw,32px)}
+.mp>.label{display:block}
+.mp-in{position:relative;margin-top:30px}
+.mp ol{list-style:none}
+.mp li{position:relative;display:grid;grid-template-columns:92px minmax(0,1fr);align-items:baseline;padding:0 0 38px 44px}
+.mp li:last-child{padding-bottom:0}
+.mp time{font-size:17px;font-weight:600;line-height:1;color:var(--muted);font-variant-numeric:tabular-nums}
+.mp b{font-size:clamp(20px,1.8vw,27px);font-weight:600;letter-spacing:-.03em;line-height:1.25}
+.mp .now b{font-weight:700}.mp .now time,.mp .now b{color:var(--accent-text)}
+.mp-line{position:absolute;width:1.5px;left:6.75px;top:16px;bottom:var(--end,18px);background:var(--border)}
+.mp-line i{position:absolute;inset:0;background:var(--accent)}
+.mp-node{position:absolute;left:0;top:8px;width:15px;height:15px;border-radius:50%;background:var(--bg);border:1.5px solid var(--accent)}
+.now .mp-node{background:var(--accent);box-shadow:0 0 0 6px color-mix(in srgb,var(--accent) 22%,transparent)}
+.anim .mp-line i{transform:scaleY(0);transform-origin:top;transition:transform 1.7s cubic-bezier(.45,.05,.3,1)}
+.anim .mp li{opacity:0;transform:translateY(14px);transition:opacity .8s var(--ease),transform .9s var(--ease);transition-delay:calc(.25s + var(--i)*.38s)}
+.anim .mp.in li{opacity:1;transform:none}
+.anim .mp.in .mp-line i{transform:none}
+@media (min-width:1200px){
+  .ab{grid-template-rows:auto 1fr}
+  .ab .principles{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));column-gap:24px}
+  .ab .principles li{display:block;border-bottom:0;padding:20px 0 0}
+  .ab .principles li:hover{padding-left:0}
+  .ab .principles span{display:block;margin-top:8px;font-size:15px;max-width:26ch}
+}
+@media (max-width:1199px){ .ab{row-gap:56px} }
+@media (max-width:900px) and (min-width:641px){
+  .ab .about-copy{grid-column:6/13;padding-left:12px}.ab .mp{grid-column:6/13;margin-left:12px}
+  .ab .about-lead{font-size:28px}.ab .about-body{margin-top:32px;gap:20px}
+}
+@media (max-width:640px){
+  .ab{grid-template-columns:minmax(0,1fr);row-gap:48px}
+  .ab .about-photo,.ab .about-copy,.ab .mp,.ab .principles{grid-column:1;grid-row:auto}
+  .ab .about-photo{width:100%;max-width:420px}
+  .ab .about-body{margin-top:32px;gap:20px}
+  .mp li{display:block;padding:0 0 32px 38px}
+  .mp time{display:block}.mp b{display:block;margin-top:8px}
+  .mp-node{top:1px}.mp-line{top:8px}
+}
+
